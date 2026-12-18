@@ -2,8 +2,8 @@ packages:
   - apps/*
   - packages/*
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@1.5.0
-  vite-plus: 1.5.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0
+  vite-plus: 0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0
 overrides:
   vite@*: 'catalog:'
   '@types/react': 19.2.15
